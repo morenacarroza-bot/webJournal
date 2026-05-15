@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap');
+
+body{
+    /*Propiedades: valor*/
+    background-color:cornsilk;
+    color: hotpink;
+    font-family: "Monsieur La Doulaise", cursive;
+    
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    
+    margin: 0;
+}
+
+header{
+    background-color: rgb(248, 210, 231);
+    position: sticky;
+    top: 0;
+}
+
+h1{
+    text-align: center;
+    margin: 0cqmin;
+    padding: 40px 0px 40px 0px;
+}
+
+h2{
+  text-align: center;
+}
+
+span{
+    background-color: pink;
+}
+
+.resaltado{
+    background-color: lightcyan;
+}
+
+.ejemplos{
+    background-color: #CFECF3;
+    width: 300px;
+    color: #F13E93;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0px;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    /*Clase 5*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.botonver{
+    background-color: cornflowerblue;
+    width: 80px;
+    height: 40px;
+    border-radius: 15px;
+    border: none;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.contenedorUbicacion{
+    display: flex;
+    justify-content: space-around;
+}
+
+.divInfoUbicacion{
+   width: 600px;
+}
+
+.navegacion{
+    display: flex;
+    justify-content: space-around;
+}
+
+.link{
+   background-color: purple;
+   color: aquamarine;
+   padding: 20px;
+}
+
+footer{
+   background-color: #FFA6FB;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.redesSociales{
+   display: flex;
+   justify-content: center;
+}
